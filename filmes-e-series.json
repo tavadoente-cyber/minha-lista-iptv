@@ -1,0 +1,134 @@
+{
+ "series": [
+  {
+   "nome": "Fantômas (1913)",
+   "itens": [
+    "1913fantomas1alombredelaguillotine",
+    "1913juvecontrefantomas",
+    "1913-le-mort-qui-tue",
+    "FantomasContreFantomas1914",
+    "fantomas-1913-episode-5"
+   ]
+  },
+  {
+   "nome": "Les Vampires (1915)",
+   "itens": [
+    "lesVampires1915Episode1-theSeveredHead",
+    "lesVampires1915Episode2-theRingThatKills",
+    "lesVampires1915Episode3-theRedCodebook",
+    "lesVampires1915Episode4-theSpectre",
+    "lesVampires1915Episode5-lvasionDuMort",
+    "lesVampires1915Episode6-hypnoticEyes",
+    "lesVampires1915Episode7-satanus",
+    "lesVampires1915Episode8-theThunderMaster",
+    "lesVampires1915Episode9-thePoisoner",
+    "lesVampires1915Episode10-theTerribleWedding"
+   ]
+  },
+  {
+   "nome": "Judex (1916)",
+   "itens": [
+    "JudexEpisode01LOmbreMystrieuse1916"
+   ]
+  },
+  {
+   "nome": "Tih-Minh (1918)",
+   "parte": "Parte",
+   "itens": [
+    "Tih-Minh"
+   ]
+  },
+  {
+   "nome": "Caminandes (animação)",
+   "itens": [
+    "Caminandes1LlamaDrama",
+    "Caminandes2GranDillama",
+    "CaminandesLlamigos"
+   ]
+  }
+ ],
+ "filmes": [
+  {
+   "nome": "Viagem à Lua (1902)",
+   "item": "le-voyage-dans-la-lune-1902-georges-melies"
+  },
+  {
+   "nome": "A Viagem Impossível (1904)",
+   "item": "The_Impossible_Voyage"
+  },
+  {
+   "nome": "O Hotel Elétrico (1908)",
+   "item": "ElHotelElectrico"
+  },
+  {
+   "nome": "Max Wants a Divorce (1917)",
+   "item": "MaxLinderInMaxWantsADivorce1917"
+  },
+  {
+   "nome": "O Lírio Quebrado (1919)",
+   "item": "Broken.Blossoms"
+  },
+  {
+   "nome": "O Gabinete do Dr. Caligari (1920)",
+   "item": "DasKabinettdesDoktorCaligariTheCabinetofDrCaligari"
+  },
+  {
+   "nome": "Nosferatu (1922)",
+   "item": "Nosferatu1922",
+   "ficheiro": "Nosferatu.mp4"
+  },
+  {
+   "nome": "Nanook - O Esquimó (1922)",
+   "item": "nanookOfTheNorth1922"
+  },
+  {
+   "nome": "O Último Homem (1924)",
+   "item": "Der_letzte_Mann",
+   "partes": true
+  },
+  {
+   "nome": "O Fantasma da Ópera (1925)",
+   "item": "ThePhantomoftheOpera"
+  },
+  {
+   "nome": "Fausto (1926)",
+   "item": "FaustF.W.MurnauSilentFilm"
+  },
+  {
+   "nome": "Aurora (1927)",
+   "item": "WschodSlonca"
+  },
+  {
+   "nome": "Elephants Dream (2006)",
+   "grupo": "Animação",
+   "item": "ElephantsDream",
+   "ficheiro": "ed_hd"
+  },
+  {
+   "nome": "Big Buck Bunny (2008)",
+   "grupo": "Animação",
+   "item": "BigBuckBunny_124"
+  },
+  {
+   "nome": "Sintel (2010)",
+   "grupo": "Animação",
+   "item": "Sintel",
+   "ficheiro": "stereo"
+  },
+  {
+   "nome": "Tears of Steel (2012)",
+   "grupo": "Animação",
+   "item": "Tears-of-Steel"
+  },
+  {
+   "nome": "Cosmos Laundromat (2015)",
+   "grupo": "Animação",
+   "item": "CosmosLaundromatFirstCycle"
+  },
+  {
+   "nome": "Spring (2019)",
+   "grupo": "Animação",
+   "item": "springopenmovie"
+  }
+ ]
+}
